@@ -195,6 +195,7 @@ bindsym $mod+r mode "resize"
 bar {
         status_command i3status -c ~/.config/i3/i3status
         position top
+        tray_output primary
         i3bar_command i3bar -t
         colors {
                 background #00000000
