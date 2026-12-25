@@ -88,6 +88,13 @@ config.keys = {
 			direction = "Right",
 		}),
 	},
+	{
+		key = "/",
+		mods = "ALT",
+		action = wezterm.action.SplitPane({
+			direction = "Down",
+		}),
+	},
 
 	-- tab management
 	{
